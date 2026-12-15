@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bfree funded — Free $5,000 Demo Challenge</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263c;--text:#f4f7fb;--muted:#9fb0c6;--green:#39d69a;--line:#293a53;--blue:#75a7ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px max(5vw,20px);border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b1220ed;backdrop-filter:blur(12px);z-index:2}
+.logo{font-weight:850;font-size:1.35rem;letter-spacing:-.6px}.logo span{color:var(--green)}
+nav{display:flex;gap:22px;align-items:center}a{color:var(--muted);text-decoration:none}a:hover{color:white}
+button,.button{border:0;border-radius:10px;padding:11px 17px;background:var(--green);color:#062015;font-weight:800;cursor:pointer}
+button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+main{max-width:1120px;margin:auto;padding:46px 22px 70px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center;padding:44px 0 58px}
+.eyebrow{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.02;letter-spacing:-2.5px;margin:15px 0}
+p{color:var(--muted)}.hero p{font-size:1.12rem;max-width:590px}
+.hero-card,.card{background:linear-gradient(145deg,var(--panel),#101a2b);border:1px solid var(--line);border-radius:18px;padding:24px}
+.balance{font-size:2.6rem;font-weight:850;letter-spacing:-1px;margin:4px 0;color:var(--green)}
+.small{font-size:.85rem;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.stat{background:var(--panel2);padding:14px;border-radius:12px}.stat strong{display:block;font-size:1.2rem}
+section{margin-top:36px}.section-title{font-size:1.8rem;letter-spacing:-.7px;margin-bottom:15px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px}
+.feature b{display:block;margin:7px 0}.icon{font-size:1.5rem}
+.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.rule{padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.form-wrap{max-width:540px;margin:25px auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}
+label{display:block;font-size:.9rem;margin:13px 0 6px;color:#dce6f3}
+input{width:100%;padding:12px;border-radius:9px;border:1px solid var(--line);background:#0b1423;color:white;font-size:1rem}
+.notice{font-size:.85rem;padding:13px;border-left:3px solid var(--blue);background:#14233a;color:#c8d8ed;border-radius:7px}
+.hidden{display:none}.dashboard{display:none}.dashboard.active{display:block}
+.progress{height:10px;background:#26364d;border-radius:99px;overflow:hidden}.progress span{display:block;width:0;height:100%;background:var(--green)}
+footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){nav a{display:none}.hero{grid-template-columns:1fr;padding-top:25px}.features{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}header{padding:15px 20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">bfree <span>funded</span></div>
+  <nav><a href="#how">How it works</a><a href="#rules">Rules</a><a href="#register">Register</a><button class="secondary" onclick="showLogin()">Log in</button></nav>
+</header>
+<main>
+  <div id="home">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Free practice challenge · MT5 pathway</div>
+        <h1>Your trading journey starts with <span style="color:var(--green)">$5,000.</span></h1>
+        <p>Practice your strategy, learn disciplined risk management, and track your progress in a simulated Forex challenge.</p>
+        <a class="button" href="#register">Join the free demo</a>
+        <p class="small">No deposit required for this practice prototype.</p>
+      </div>
+      <div class="hero-card">
+        <div class="small">STARTING DEMO BALANCE</div>
+        <div class="balance">$5,000.00</div>
+        <div class="small">Simulated account · Not withdrawable funds</div>
+        <div class="stats">
+          <div class="stat"><span class="small">Profit target</span><strong>8%</strong></div>
+          <div class="stat"><span class="small">Max daily loss</span><strong>5%</strong></div>
+          <div class="stat"><span class="small">Max loss</span><strong>10%</strong></div>
+        </div>
+      </div>
+    </div>
+    <section id="how">
+      <h2 class="section-title">How it works</h2>
+      <div class="features">
+        <div class="feature"><div class="icon">✍️</div><b>1. Create an account</b><p>Register to access your personal practice dashboard.</p></div>
+        <div class="feature"><div class="icon">📈</div><b>2. Practice trading</b><p>Use a simulated $5,000 balance and follow the challenge rules.</p></div>
+        <div class="feature"><div class="icon">🏁</div><b>3. Track your progress</b><p>Review your performance and build consistent habits.</p></div>
+      </div>
+    </section>
+    <section id="rules">
+      <h2 class="section-title">Demo challenge rules</h2>
+      <div class="rules">
+        <div class="rule"><span class="small">Starting balance</span><br><b>$5,000 virtual funds</b></div>
+        <div class="rule"><span class="small">Profit target (example)</span><br><b>8% · $400</b></div>
+        <div class="rule"><span class="small">Maximum daily loss (example)</span><br><b>5% · $250</b></div>
+        <div class="rule"><span class="small">Maximum total loss (example)</span><br><b>10% · $500</b></div>
+      </div>
+      <p class="notice">These are sample practice settings only. They are not verified firm rules or a promise of a funded account. Set and publish final rules before inviting traders.</p>
+    </section>
+    <section id="register">
+      <div class="form-wrap">
+        <div class="eyebrow">Get started</div><h2 style="margin:5px 0 0">Create your trader profile</h2>
+        <p class="small">This prototype stores your demo profile only in this browser.</p>
+        <form id="signup">
+          <label for="name">Full name</label><input id="name" required autocomplete="name" placeholder="Your name">
+          <label for="email">Email address</label><input id="email" required type="email" autocomplete="email" placeholder="you@example.com">
+          <label for="password">Create password</label><input id="password" required type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters">
+          <p class="notice">Prototype only: do not enter a password you use elsewhere. This page has no secure server or real authentication.</p>
+          <button style="width:100%;margin-top:14px" type="submit">Create demo profile</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  <div id="dash" class="dashboard">
+    <button class="secondary" onclick="logout()">← Log out</button>
+    <section>
+      <div class="eyebrow">Trader dashboard</div><h1 style="font-size:2.5rem">Welcome, <span id="traderName"></span></h1>
+      <div class="card">
+        <div class="small">SIMULATED ACCOUNT BALANCE</div><div class="balance" id="balance">$5,000.00</div>
+        <div class="stats">
+          <div class="stat"><span class="small">Starting balance</span><strong>$5,000</strong></div>
+          <div class="stat"><span class="small">Demo P/L</span><strong id="pl">$0.00</strong></div>
+          <div class="stat"><span class="small">Target</span><strong>$5,400</strong></div>
+        </div>
+        <p class="small">Example progress toward an 8% target</p><div class="progress"><span id="bar"></span></div>
+      </div>
+      <div class="card" style="margin-top:15px">
+        <h2>Practice account controls</h2>
+        <p>This starter dashboard does not connect to MT5 or receive live trades.</p>
+        <label for="change">Add simulated profit/loss (USD)</label><input id="change" type="number" step="0.01" placeholder="Example: 25 or -10">
+        <button style="margin-top:12px" onclick="updateBalance()">Update demo result</button>
+        <button class="secondary" style="margin:12px 0 0 8px" onclick="resetBalance()">Reset demo</button>
+      </div>
+    </section>
+  </div>
+  <div id="login" class="form-wrap hidden">
+    <button class="secondary" onclick="closeLogin()">← Back</button><h2>Log in to this browser demo</h2>
+    <label>Email address</label><input id="loginEmail" type="email">
+    <button style="margin-top:14px" onclick="login()">Continue</button>
+    <p class="small">Uses the demo profile saved in this browser only.</p>
+  </div>
+</main>
+<footer>© 2026 bfree funded · Educational demo only · No real capital, brokerage, or payouts are provided by this prototype.</footer>
+<script>
+const KEY='bfreeFundedDemoProfile';
+let balance=5000;
+function profile(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+function showDash(p){document.getElementById('home').style.display='none';document.getElementById('login').classList.add('hidden');document.getElementById('dash').classList.add('active');document.getElementById('traderName').textContent=p.name;render()}
+function render(){document.getElementById('balance').textContent='$'+balance.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});let pl=balance-5000;document.getElementById('pl').textContent=(pl>=0?'+$':'-$')+Math.abs(pl).toFixed(2);document.getElementById('bar').style.width=Math.max(0,Math.min(100,pl/400*100))+'%'}
+document.getElementById('signup').addEventListener('submit',e=>{e.preventDefault();let p={name:document.getElementById('name').value,email:document.getElementById('email').value};localStorage.setItem(KEY,JSON.stringify(p));balance=5000;showDash(p)});
+function showLogin(){document.getElementById('home').style.display='none';document.getElementById('login').classList.remove('hidden')}
+function closeLogin(){document.getElementById('login').classList.add('hidden');document.getElementById('home').style.display='block'}
+function login(){let p=profile();if(!p||p.email!==document.getElementById('loginEmail').value){alert('No matching demo profile found in this browser. Register first.');return}showDash(p)}
+function updateBalance(){let v=Number(document.getElementById('change').value);if(!Number.isFinite(v)||!document.getElementById('change').value){alert('Enter a valid amount.');return}balance=Math.max(0,balance+v);render();document.getElementById('change').value=''}
+function resetBalance(){balance=5000;render()}
+function logout(){document.getElementById('dash').classList.remove('active');document.getElementById('home').style.display='block'}
+</script>
+</body></html>
